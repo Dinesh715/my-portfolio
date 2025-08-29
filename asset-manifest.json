@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/my-portfolio/static/css/main.910858e1.css",
+    "main.js": "/my-portfolio/static/js/main.325288d5.js",
+    "static/media/DINESH-RESUME.pdf": "/my-portfolio/static/media/DINESH-RESUME.ac631499f07302a58006.pdf",
+    "index.html": "/my-portfolio/index.html",
+    "main.910858e1.css.map": "/my-portfolio/static/css/main.910858e1.css.map",
+    "main.325288d5.js.map": "/my-portfolio/static/js/main.325288d5.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.910858e1.css",
+    "static/js/main.325288d5.js"
+  ]
+}

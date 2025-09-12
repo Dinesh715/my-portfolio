@@ -1,4 +1,4 @@
-# 🌐 Kalaicharan M – AI, Data Science & Backend Developer Portfolio
+# 🌐 DINESH KUMAR M – AI, Data Science & Backend Developer Portfolio
 
 Welcome to my personal portfolio! I'm Dinesh Kumar M, an aspiring AI/ML and Data Analytics professional passionate about building impactful solutions through data-driven insights and intelligent systems. This portfolio highlights my technical projects, research work, and career goals.
 
@@ -6,7 +6,7 @@ Welcome to my personal portfolio! I'm Dinesh Kumar M, an aspiring AI/ML and Data
 
 ## 🚀 Live Portfolio
 
-🔗 [kalaicharan-portfolio.netlify.app](https://kalaicharan-portfolio.netlify.app)
+🔗 dineshportfolio715.netlify.app](https://dineshportfolio715.netlify.app/)
 
 ---
 
@@ -61,7 +61,7 @@ Feel free to reach out for collaborations, freelance gigs, or career opportuniti
 - 📧 Email: dineshapple14@gmail.com
 - 📞 Phone: +91 9084455665
 - 💼 LinkedIn: [linkedin.com/in/kalaicharan-m](https://www.linkedin.com/in/dinesh715/)
-- 🌐 Portfolio: [kalaicharan-portfolio.netlify.app](https://kalaicharan-portfolio.netlify.app)
+- 🌐 Portfolio: [dineshportfolio715.netlify.app](https://dineshportfolio715.netlify.app/)
 
 ---
 
@@ -75,7 +75,7 @@ Feel free to reach out for collaborations, freelance gigs, or career opportuniti
 
 ## 📄 Resume & Gigs
 
-- 📄 [Download Resume](#) *(Add link if hosted)*
+- 📄 [Download Resume](#) https://drive.google.com/file/d/1qHugMzd639o9Ddkarc8ofRc33Q_NzZgf/view?usp=sharing
 - 🛠️ Freelancing Gigs: Available on Fiverr, Upwork *(Add links if applicable)*
 
 ---
